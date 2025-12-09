@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getValue",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Udemy_Contracts/Types.sol": "TypeContract"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Udemy_Contracts/Types.sol": {
+			"keccak256": "0x84bac827f2bc3f9420f306a87d6738620c4bfa91389989b5a5e05f271bcbffe5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3b7449095a5845279a70461abe5dc866f7d72ae765f447bdcef0b6d8241d6e46",
+				"dweb:/ipfs/QmXrgKYLiaMK2zeRYy9wWoMiz9XUVYCxpE11o4NmkhZ4jC"
+			]
+		}
+	},
+	"version": 1
+}
